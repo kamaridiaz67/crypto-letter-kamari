@@ -43,3 +43,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Revision 2: letter stays short, one moment, one lesson, opening "Dear future me,".
